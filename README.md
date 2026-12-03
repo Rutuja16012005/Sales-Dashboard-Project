@@ -17,12 +17,17 @@ The dashboard helps answer key business questions like:
 | Superstore Sales Dataset.xlsx | Cleaned dataset in Excel |
 
 
-
-
-
 ## 🛠️ Tools & Skills Used
 - Data Cleaning, Data Modelling
 -  Pivot Tables, Charts & Slicers
 - GitHub for Version Control
 
 ![Sales by Region](RegionSales.png)
+
+![Sales by Category](CategorySales.png)
+
+![Sales by Year](YearSales.png)
+
+![Dashboard](Dashboard.png)
+
+![Formula](Formula.png)
