@@ -25,3 +25,4 @@ The dashboard helps answer key business questions like:
 -  Pivot Tables, Charts & Slicers
 - GitHub for Version Control
 
+![Sales by Region](RegionSales.png)
