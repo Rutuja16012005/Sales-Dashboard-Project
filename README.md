@@ -30,4 +30,4 @@ The dashboard helps answer key business questions like:
 
 ![Dashboard](Dashboard.png)
 
-![Formula](Formula.png)
+![Formula](Formulas.png)
